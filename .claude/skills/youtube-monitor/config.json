@@ -1,0 +1,13 @@
+{
+  "channels": [
+    {"name": "AgentOS", "id": "UC2ODfJSf8L4PeCw4ebTECJQ"},
+    {"name": "노정석", "id": "UCz-BiVywYdO6iXhjXkw_Kgw"},
+    {"name": "BZCF", "id": "UCWgXoKQ4rl7SY9UHuAwxvzQ"}
+  ],
+  "keywords": ["Claude", "Anthropic", "AI agent", "LLM", "GPT", "agent"],
+  "filters": {
+    "exclude_shorts": true,
+    "match_any_keyword": true
+  },
+  "max_per_channel": 15
+}
